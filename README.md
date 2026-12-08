@@ -14,7 +14,7 @@ The project demonstrates practical data analytics skills, including data prepara
 
 ## Dashboard Preview
 
-![Customer Profitability Dashboard](Screenshots/Customer_Profitability_Dashboard.png)
+![Customer Profitability Dashboard](Screenshots/Customer%20Profitability%20Dashboard.png)
 
 ## Business Questions
 
