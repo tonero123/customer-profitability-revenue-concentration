@@ -105,6 +105,14 @@ customer-profitability-revenue-concentration/
 │
 └── README.md
 ```
+## Project Files
+
+| Resource | Description |
+|---|---|
+| [Power BI Report](PowerBI_Report/Customer_Profitability_Revenue_Concentration_Analysis.pbix) | Download the interactive Power BI report |
+| [Dataset](Dataset/Customer_Profitability_Practical_Dataset.xlsx) | Download the synthetic business dataset |
+| [Dashboard Screenshot](Screenshots/Customer%20Profitability%20Dashboard.png) | View the dashboard preview |
+| [Detailed Case Study](Documentation/Customer_Profitability_Case_Study.md) | Read the full project documentation |
 
 ## Limitations
 
