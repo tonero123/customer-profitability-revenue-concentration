@@ -85,13 +85,25 @@ These recommendations identify areas for further investigation; the analysis doe
 ## Project Structure
 
 ```text
-Customer_Profitability_Analysis/
+customer-profitability-revenue-concentration/
+│
+├── Dataset/
+│   ├── Customer_Profitability_Practical_Dataset.xlsx
+│   └── README.md
+│
+├── Documentation/
+│   ├── Customer_Profitability_Case_Study.md
+│   └── README.md
 │
 ├── PowerBI_Report/
+│   ├── Customer_Profitability_Revenue_Concentration_Analysis.pbix
+│   └── README.md
+│
 ├── Screenshots/
-├── Documentation/
-├── Dataset/
-└── Portfolio_Assets/
+│   ├── Customer_Profitability_Dashboard.png
+│   └── README.md
+│
+└── README.md
 ```
 
 ## Limitations
