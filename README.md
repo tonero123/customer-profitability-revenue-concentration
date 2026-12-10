@@ -95,8 +95,11 @@ customer-profitability-revenue-concentration/
 │   ├── Customer_Profitability_Case_Study.md
 │   └── README.md
 │
+├── Portfolio_Assets/
+│   └── README.md
+│
 ├── PowerBI_Report/
-│   ├── Customer_Profitability_Revenue_Concentration_Analysis.pbix
+│   ├── Customer_Profitability_Revenue_Concentration.pbix
 │   └── README.md
 │
 ├── Screenshots/
